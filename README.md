@@ -73,7 +73,7 @@ A direção foi minha. A IA acelera a produção, mas cada decisão de marca, de
 | Cenas | 7, sem corte entre elas |
 | Dependências | 0 |
 | Lighthouse no celular, com placa de vídeo (31/12/2026) | 97 em desempenho, 100 em acessibilidade e em práticas recomendadas |
-| PageSpeed no celular, sem placa de vídeo (31/12/2026) | 69 em desempenho, 100 em acessibilidade e em práticas recomendadas |
+| PageSpeed no celular e no computador, na versão leve (31/12/2026) | 100 em desempenho, em acessibilidade e em práticas recomendadas (antes dela: 69 e 68 em desempenho) |
 | Fluidez média em celular simulado | 57 quadros por segundo |
 | Peso da visita completa | cerca de 6,4 MB no celular e 7,1 MB no computador |
 
