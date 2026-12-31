@@ -71,7 +71,8 @@ A direção foi minha. A IA acelera a produção, mas cada decisão de marca, de
 | Páginas | 1 |
 | Cenas | 7, sem corte entre elas |
 | Dependências | 0 |
-| Lighthouse no celular (31/12/2026) | 91 a 94 em desempenho, 100 em acessibilidade e em práticas recomendadas |
+| Lighthouse no celular, com placa de vídeo (31/12/2026) | 97 em desempenho, 100 em acessibilidade e em práticas recomendadas |
+| PageSpeed no celular, sem placa de vídeo (31/12/2026) | 69 em desempenho, 100 em acessibilidade e em práticas recomendadas |
 | Fluidez média em celular simulado | 57 quadros por segundo |
 | Peso da visita completa | cerca de 6,4 MB no celular e 7,1 MB no computador |
 
@@ -147,6 +148,6 @@ e abrir `http://localhost:8000`.
 
 ## Status e limitações
 
-A experiência está montada no celular e adaptada para o computador, em um endereço de teste ainda fora dos buscadores. Os testes foram feitos em navegador, com telas simuladas; falta validar em aparelhos reais. Em telas grandes, as fotos da festa perdem um pouco de nitidez quando a câmera chega perto. O site depende de WebGL2: ainda não há uma versão simples para aparelhos sem ele.
+A experiência está montada no celular e adaptada para o computador, em um endereço de teste ainda fora dos buscadores. Os testes foram feitos em navegador, com telas simuladas; falta validar em aparelhos reais. Em telas grandes, as fotos da festa perdem um pouco de nitidez quando a câmera chega perto. O site depende de WebGL2 e de placa de vídeo: sem ela, como nos servidores do PageSpeed, a abertura fica pesada, e ainda não há uma versão simples para esses aparelhos.
 
 Mapa © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright), sob a licença ODbL. Relevo: Mapzen Terrain Tiles. Fontes Gloock, Instrument Serif e Figtree, do Google Fonts, sob a licença SIL Open Font.
