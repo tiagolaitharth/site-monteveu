@@ -31,7 +31,8 @@ O **Monte Véu** é uma fazenda para casamentos no campo, na zona rural de Londr
 - **Véu que responde:** o véu da noiva passa pela tela, esconde "Cabe todo mundo?" e revela o salão com 180 convidados;
 - **Preço no vidro molhado:** a porta do galpão fecha, com a chave na fechadura e os valores à vista;
 - **Data que amanhece:** cada data é uma luzinha; ao tocar, ela vira o sol, o dia nasce e aparece o preço daquele dia;
-- **Mapa em relevo:** a estrada é traçada da fazenda até Londrina sobre o terreno real.
+- **Mapa em relevo:** a estrada é traçada da fazenda até Londrina sobre o terreno real;
+- **Versão leve:** em aparelho sem WebGL ou sem placa de vídeo, a mesma visita acontece com fotos, sem perder títulos, preços, data e contato.
 
 ![Cinco momentos do site no celular](docs/celular.jpg)
 
@@ -101,6 +102,7 @@ A direção foi minha. A IA acelera a produção, mas cada decisão de marca, de
 | Desempenho inicial de 28 no celular | Letras preparadas antes, imagens por tamanho de tela e o resto só depois do primeiro toque |
 | Tela preta de até 3 segundos em celular lento | O papel e o cabeçalho aparecem logo, enquanto o desenho é preparado |
 | Fotos em pé numa tela larga | A câmera respeita as bordas da foto e os títulos têm medida própria no computador |
+| Página vazia em aparelho sem WebGL | Uma versão leve, em canvas 2D, assume sozinha e também entra se o aparelho travar |
 | Mapa real sem carregar um serviço de mapas | Ruas e relevo viraram arquivos pequenos, desenhados pelo próprio site |
 
 ## Organização do código
@@ -108,10 +110,13 @@ A direção foi minha. A IA acelera a produção, mas cada decisão de marca, de
 ```text
 ├── index.html     a página, com os estilos e os metadados
 ├── motor.js       abertura, festa na árvore, gota e salão, em WebGL2
+├── leve.js        a versão leve, sem WebGL
 ├── quinta.js      a porta que fecha e o preço
 ├── sexta.js       a escolha da data
 ├── setima.js      o mapa em relevo
 ├── img/           fotos e letras da abertura (m: celular, g: computador)
+├── leve/          fotos da versão leve
+├── fontes/        as quatro fontes do site
 ├── quinta/        vidro, moldura e flor da porta
 ├── sexta/         a paisagem à noite e ao amanhecer
 ├── setima/        ruas, estrada e relevo
@@ -148,6 +153,6 @@ e abrir `http://localhost:8000`.
 
 ## Status e limitações
 
-A experiência está montada no celular e adaptada para o computador, em um endereço de teste ainda fora dos buscadores. Os testes foram feitos em navegador, com telas simuladas; falta validar em aparelhos reais. Em telas grandes, as fotos da festa perdem um pouco de nitidez quando a câmera chega perto. O site depende de WebGL2 e de placa de vídeo: sem ela, como nos servidores do PageSpeed, a abertura fica pesada, e ainda não há uma versão simples para esses aparelhos.
+A experiência está montada no celular e adaptada para o computador, em um endereço de teste ainda fora dos buscadores. Os testes foram feitos em navegador, com telas simuladas; falta validar em aparelhos reais. Em telas grandes, as fotos da festa perdem um pouco de nitidez quando a câmera chega perto. Sem WebGL2 ou sem placa de vídeo, a versão leve troca os voos de câmera por aproximações nas fotos, e pode ter pequenas travadas na passagem do preço para a data.
 
 Mapa © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright), sob a licença ODbL. Relevo: Mapzen Terrain Tiles. Fontes Gloock, Instrument Serif e Figtree, do Google Fonts, sob a licença SIL Open Font.
